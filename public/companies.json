@@ -1,0 +1,5 @@
+[
+  {"id":"1","name":"Aurora Tech","location":"Bengaluru, India","industry":"Fintech","size":120,"website":"https://aurora.example.com"},
+  {"id":"2","name":"Nimbus Labs","location":"San Francisco, USA","industry":"SaaS","size":60,"website":"https://nimbus.example.com"},
+  {"id":"3","name":"ByteCraft","location":"Hyderabad, India","industry":"AI","size":30,"website":"https://bytecraft.example.com"}
+]
